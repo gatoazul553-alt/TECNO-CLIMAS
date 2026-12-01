@@ -1,0 +1,6 @@
+{
+  "name": "Tecno Climas",
+  "description": "Estación climática inteligente para Santa Anita, Lima con porcentajes de calor, frío y lluvia, alertas de desastre, mapa interactivo de negocios, calendario inteligente y asistente IA.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
